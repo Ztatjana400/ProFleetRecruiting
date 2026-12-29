@@ -1,3 +1,11 @@
+// LENIS SMOOTH SCROLLING
+const lenis = new Lenis({
+  autoRaf: true,
+  duration: 1.2,
+  smoothWheel: true
+});
+
+
 // Check device sizes
 const isSmallPhone = window.innerWidth <= 360;
 const isUltraSmallPhone = window.innerWidth <= 280;
