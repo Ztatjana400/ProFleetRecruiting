@@ -8,6 +8,9 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+    <link rel="stylesheet" href="https://unpkg.com/lenis@1.3.32/dist/lenis.css">
+    
     <style>
       :root {
         --primary: #FF6B00;
@@ -769,9 +772,17 @@
 </footer>
 
     <!-- Header Scroll Effect -->
+    <script src="https://unpkg.com/lenis@1.3.32/dist/lenis.min.js"></script>
     <script>
-      let lastScrollY = window.scrollY;
-      const header = document.getElementById('header');
+  // LENIS SMOOTH SCROLLING
+  const lenis = new Lenis({
+    autoRaf: true,
+    duration: 1.2,
+    smoothWheel: true
+  });
+  let lastScrollY = window.scrollY;
+  const header = document.getElementById('header');
+
 
       window.addEventListener('scroll', () => {
         const currentScrollY = window.scrollY;
